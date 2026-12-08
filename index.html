@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>papa.cx</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    display:flex;align-items:center;justify-content:center;
+    background:#fff;
+    font-family:'Outfit',system-ui,sans-serif;
+  }
+  .logo{
+    font-size:clamp(3rem,12vw,9rem);
+    font-weight:600;
+    letter-spacing:-.02em;
+    color:#0B1130;
+    display:inline-flex;align-items:baseline;
+    user-select:none;
+  }
+  .dot{
+    width:.2em;height:.2em;border-radius:50%;
+    background:#8B2BF5;
+    display:inline-block;margin:0 .05em;
+  }
+  .cx{
+    background:linear-gradient(90deg,#8B2BF5 0%,#5B4BFA 50%,#2F6BFF 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+</style>
+</head>
+<body>
+  <div class="logo">papa<span class="dot"></span><span class="cx">cx</span></div>
+</body>
+</html>
